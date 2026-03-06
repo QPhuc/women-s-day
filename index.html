@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Women's Day 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating hearts background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="title">Happy Women's Day 8/3</h1>
+      <div class="heart-icon">
+        <div class="heart beating"></div>
+      </div>
+      <p class="subtitle">To someone truly special</p>
+    </div>
+    <a href="#letter" class="scroll-arrow">&#8595;</a>
+  </section>
+
+  <!-- Love Letter Section -->
+  <section class="letter-section" id="letter">
+    <div class="envelope" id="envelope">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body">
+        <p class="envelope-text">Click to open 💌</p>
+      </div>
+    </div>
+    <div class="love-letter hidden" id="loveLetter">
+      <h2>My Dearest,</h2>
+      <p>
+        Every moment with you feels like a beautiful dream I never want to wake up from.
+        You are the reason my heart beats, the light in my darkest days, and the smile
+        I carry everywhere I go.
+      </p>
+      <p>
+        Thank you for being you — perfectly, wonderfully, amazingly you.
+      </p>
+      <p class="signature">Forever yours ❤️</p>
+    </div>
+  </section>
+
+  <!-- Question Section -->
+  <section class="question-section" id="question">
+    <h2 class="question-title">Do you love me?</h2>
+    <div class="button-group">
+      <button class="btn btn-yes" id="btnYes">Yes! 💖</button>
+      <button class="btn btn-no" id="btnNo">No 😢</button>
+    </div>
+    <div class="response hidden" id="responseYes">
+      <h2>Yay! 🥰💕🎉</h2>
+      <p>You just made me the happiest person in the world!</p>
+      <div class="celebration" id="celebration"></div>
+    </div>
+  </section>
+
+  <!-- Tetris Heart Section (from 006) - shown on Yes click -->
+  <section class="gallery-section hidden" id="heartSection">
+    <div class="tetris-container" onselectstart="return false;" unselectable="on" style="-moz-user-select:none;">
+
+      <div class="tetris-left">
+        <img src="images/biubiubiu.gif" alt="" ondragstart="return false;">
+      </div>
+
+      <div class="tetris-center love006">
+        <div class="block006">
+          <div class="div1"></div>
+          <div class="div2"></div>
+          <div class="div3"></div>
+          <div class="div4"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tetris-footer">
+      <div class="tetris-border">
+        <div class="tetris-border-top"></div>
+        <div class="tetris-border-bottom"></div>
+      </div>
+    </div>
+
+    <!-- Card reasons appear below the heart -->
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Made with ❤️ just for you</p>
+    <p class="footer-year">Women's Day 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
